@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-26
+
+Moved hosting and DNS off the Gozong production load balancer onto Cloudflare and the La Tanda / codesalvage Caddy host (`34.170.16.225`). `saintevens.net` now 301s to `https://saintevens.com`. Mail stays at Google. Full record: [DNS.md](DNS.md).
+
 ## 2026-11-11
 
 Contact lists the source of this page: https://github.com/saintevens/saintevens.com
