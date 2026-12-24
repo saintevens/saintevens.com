@@ -258,7 +258,7 @@
       align-items: start;
       margin: 0 0 1.1rem;
     }
-    .file img { width: 8.6rem; height: 11.45rem; object-fit: cover; object-position: center 22%; display: block; }
+    .file img { width: 8.6rem; height: auto; aspect-ratio: 480 / 640; max-width: 100%; object-fit: cover; object-position: center 22%; display: block; justify-self: start; align-self: start; }
     .tag { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); margin: 0 0 0.2rem; }
     .file h3 { margin: 0; font-size: 1.2rem; }
     .file p { margin: 0.35rem 0 0; }
@@ -267,7 +267,7 @@
       .stamp { float: none; margin: 0 0 0.8rem; }
       .sheet { margin: 0.6rem; }
       .file { grid-template-columns: 1fr; }
-      .file img { width: 8.6rem; }
+      .file img { width: 8.6rem; height: auto; aspect-ratio: 480 / 640; }
     }
   </style>
 </head>
