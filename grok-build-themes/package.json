@@ -1,0 +1,28 @@
+{
+  "name": "grok-build-themes-local",
+  "displayName": "Grok Build Themes",
+  "description": "Signal Forge and Ember Circuit — two dark color themes for Grok Build.",
+  "version": "1.0.0",
+  "publisher": "local",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Grok Build — Signal Forge",
+        "uiTheme": "vs-dark",
+        "path": "./themes/signal-forge-color-theme.json"
+      },
+      {
+        "label": "Grok Build — Ember Circuit",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-circuit-color-theme.json"
+      }
+    ]
+  }
+}
