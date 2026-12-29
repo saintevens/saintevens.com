@@ -114,7 +114,7 @@ Removed:
 - Docroot `/var/www/saintevens.com` (tarball backup on the host: `/home/gozong/saintevens.com-docroot-20261126T081531Z.tgz`)
 - Cloud DNS managed zones `saintevens-com` and `saintevens-net`
 
-Still on that Apache host: `gozong.com`, `gozong.biz`, `gozong.store` only.
+Gozong domain names and DNS are owned by the Domain Operations bot. `gozong.com` and `gozong.biz` are retired (HTTP 410; deeper `gozong.com` paths return 404).
 
 ## Checks
 
